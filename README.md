@@ -18,45 +18,45 @@
 
 ### Programming Languages
 
-<img src="https://www.readmecodegen.com/api/social-icon?name=java%2Cc%2Ccplusplus%2Cpython&size=56&reverseBackground=true" alt="java-c-cplusplus-python" />
+<img src="https://www.readmecodegen.com/api/social-icon?name=java%2Cc%2Ccplusplus%2Cpython&size=56&animation=shake&animationDuration=2.5&reverseBackground=true" alt="java-c-cplusplus-python" />
 
 ### Frontend and Web Development
 
-<img src="https://www.readmecodegen.com/api/social-icon?name=html5%2Ccss3%2Cjavascript%2Creact%2Cmui%2Ctailwindcss&size=56&reverseBackground=true" alt="html5-css3-javascript-react-mui-tailwindcss" />
+<img src="https://www.readmecodegen.com/api/social-icon?name=html5%2Ccss3%2Cjavascript%2Creact%2Cmui%2Ctailwindcss&size=56&animation=shake&animationDuration=2.5&reverseBackground=true" alt="html5-css3-javascript-react-mui-tailwindcss" />
 
 ### Backend Development
 
-<img src="https://www.readmecodegen.com/api/social-icon?name=fastapi%2Cflask%2Cphp%2Cnodejs&size=56&reverseBackground=true" alt="fastapi-flask-php-nodejs" />
+<img src="https://www.readmecodegen.com/api/social-icon?name=fastapi%2Cflask%2Cphp%2Cnodejs&size=56&animation=shake&animationDuration=2.5&reverseBackground=true" alt="fastapi-flask-php-nodejs" />
 
 ### AI/ML & Data Science
 
-<img src="https://www.readmecodegen.com/api/social-icon?name=scikitlearn%2Cpandas%2Cnumpy%2Cjupyter%2Cchartdotjs%2CPyTorch%2Ctensorflow%2Canaconda&size=56&reverseBackground=true" alt="scikitlearn-pandas-numpy-jupyter-chartdotjs-PyTorch-tensorflow-anaconda" />
+<img src="https://www.readmecodegen.com/api/social-icon?name=scikitlearn%2Cpandas%2Cnumpy%2Cjupyter%2Cchartdotjs%2CPyTorch%2Ctensorflow%2Canaconda&size=56&animation=shake&animationDuration=2.5&reverseBackground=true" alt="scikitlearn-pandas-numpy-jupyter-chartdotjs-PyTorch-tensorflow-anaconda" />
 - Google ADK
 - Matplotlib
 - Seaborn
 
 ### Databases & Vector Stores
 
-<img src="https://www.readmecodegen.com/api/social-icon?name=mongodb%2Csqlite%2Cmysql&size=56&reverseBackground=true" alt="mongodb-sqlite-mysql" />
+<img src="https://www.readmecodegen.com/api/social-icon?name=mongodb%2Csqlite%2Cmysql&size=56&animation=shake&animationDuration=2.5&reverseBackground=true" alt="mongodb-sqlite-mysql" />
  - Weaviate (vector DB)
  - FAISS
 
 ### LLMs & GenAI
-<img src="https://www.readmecodegen.com/api/social-icon?name=googlegemini%2Clangchain%2Chuggingface%2Collama&size=56&reverseBackground=true" alt="googlegemini-langchain-huggingface-ollama" />
+<img src="https://www.readmecodegen.com/api/social-icon?name=googlegemini%2Clangchain%2Chuggingface%2Collama&size=56&animation=shake&animationDuration=2.5&reverseBackground=true" alt="googlegemini-langchain-huggingface-ollama" />
 
 ### Cloud & DevOps
 
-<img src="https://www.readmecodegen.com/api/social-icon?name=docker%2Cgooglecloud%2Cgit%2Cgithub%2Cdigitalocean%2Cxampp%2Capacheairflow%2Cdatadog&size=56&reverseBackground=true" alt="docker-googlecloud-git-github-digitalocean-xampp-apacheairflow-datadog" />
+<img src="https://www.readmecodegen.com/api/social-icon?name=docker%2Cgooglecloud%2Cgit%2Cgithub%2Cdigitalocean%2Cxampp%2Capacheairflow%2Cdatadog%2Cjenkins&size=56&animation=shake&animationDuration=2.5&reverseBackground=true" alt="docker-googlecloud-git-github-digitalocean-xampp-apacheairflow-datadog-jenkins" />
 - vLLM
 
 ### Dev Tools & PM
-<img src="https://www.readmecodegen.com/api/social-icon?name=jira%2Cclickup%2Cconfluence&size=56&reverseBackground=true" alt="jira-clickup-confluence" />
+<img src="https://www.readmecodegen.com/api/social-icon?name=jira%2Cclickup%2Cconfluence&size=56&animation=shake&animationDuration=2.5&reverseBackground=true" alt="jira-clickup-confluence" />
 
 ### Web Application Frameworks, Design and Prtotyping
-<img src="https://www.readmecodegen.com/api/social-icon?name=gradio%2Cstreamlit%2Cfigma%2Ccanva&size=56&reverseBackground=true" alt="gradio-streamlit-figma-canva" />
+<img src="https://www.readmecodegen.com/api/social-icon?name=gradio%2Cstreamlit%2Cfigma%2Ccanva&size=56&animation=shake&animationDuration=2.5&reverseBackground=true" alt="gradio-streamlit-figma-canva" />
 
 ### IoT & Embedded Systems
-<img src="https://www.readmecodegen.com/api/social-icon?name=arduino&size=56&reverseBackground=true" alt="arduino" />
+<img src="https://www.readmecodegen.com/api/social-icon?name=arduino&size=56&animation=shake&animationDuration=2.5&reverseBackground=true" alt="arduino" />
 
 ##
 <div align="center"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RominaFdo&theme=dracula&hide_border=false&include_all_commits=true&count_private=true&layout=donut&langs_count=10&border_radius=5&size_weight=0.5&count_weight=0.5" height="300" alt="Top Languages donut chart" /> </div>
